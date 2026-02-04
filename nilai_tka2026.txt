@@ -1,0 +1,448 @@
+Setting environment for using XAMPP for Windows.
+Salsabilla Jayanti@LAPTOP-KS25C4TI c:\xampp
+# mysql -u root
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MariaDB connection id is 13
+Server version: 10.4.32-MariaDB mariadb.org binary distribution
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MariaDB [(none)]> use db_tka2026
+Database changed
+MariaDB [db_tka2026]> select * from nilai_tka2026;
+Empty set (0.009 sec)
+
+MariaDB [db_tka2026]> desc nilai_tka2026;
++------------+-------------+------+-----+---------+----------------+
+| Field      | Type        | Null | Key | Default | Extra          |
++------------+-------------+------+-----+---------+----------------+
+| id         | int(11)     | NO   | PRI | NULL    | auto_increment |
+| nis        | int(11)     | YES  |     | NULL    |                |
+| nama       | varchar(50) | YES  |     | NULL    |                |
+| jurusan    | varchar(70) | YES  |     | NULL    |                |
+| kelas      | varchar(10) | YES  |     | NULL    |                |
+| b_indo     | int(11)     | YES  |     | NULL    |                |
+| matematika | int(11)     | YES  |     | NULL    |                |
+| b_inggris  | int(11)     | YES  |     | NULL    |                |
+| pilihan_1  | int(11)     | YES  |     | NULL    |                |
+| pilihan_2  | int(11)     | YES  |     | NULL    |                |
++------------+-------------+------+-----+---------+----------------+
+10 rows in set (0.022 sec)
+
+Salsabilla Jayanti@LAPTOP-KS25C4TI c:\xampp
+#
+
+Salsabilla Jayanti@LAPTOP-KS25C4TI c:\xampp
+#
+
+Salsabilla Jayanti@LAPTOP-KS25C4TI c:\xampp
+#
+
+Salsabilla Jayanti@LAPTOP-KS25C4TI c:\xampp
+#
+
+Salsabilla Jayanti@LAPTOP-KS25C4TI c:\xampp
+# mysql -u root
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MariaDB connection id is 14
+Server version: 10.4.32-MariaDB mariadb.org binary distribution
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MariaDB [(none)]> use db_tka2026
+Database changed
+MariaDB [db_tka2026]> desc nilai_tka2026
+    -> ;
++------------+-------------+------+-----+---------+----------------+
+| Field      | Type        | Null | Key | Default | Extra          |
++------------+-------------+------+-----+---------+----------------+
+| id         | int(11)     | NO   | PRI | NULL    | auto_increment |
+| nis        | int(11)     | YES  |     | NULL    |                |
+| nama       | varchar(50) | YES  |     | NULL    |                |
+| jurusan    | varchar(70) | YES  |     | NULL    |                |
+| kelas      | varchar(10) | YES  |     | NULL    |                |
+| b_indo     | int(11)     | YES  |     | NULL    |                |
+| matematika | int(11)     | YES  |     | NULL    |                |
+| b_inggris  | int(11)     | YES  |     | NULL    |                |
+| pilihan_1  | int(11)     | YES  |     | NULL    |                |
+| pilihan_2  | int(11)     | YES  |     | NULL    |                |
++------------+-------------+------+-----+---------+----------------+
+10 rows in set (0.023 sec)
+
+MariaDB [db_tka2026]> insert into nilai_TKA2026 values
+    -> (1,25001,'Andi','rpl','XII',78,85,80,82,79),
+    -> (2,25002,'Budi','tkj','XII',70,75,72,74,71),
+    -> (3,25003,'Joko','sija','XII',88,90,85,89,87),
+    ->  (4,25004,'Dewi','dkv','XII',92,78,88,90,91),
+    -> (5,25005,'Eko','tkp','XII',65,70,68,67,69),
+    -> (6,25006,'Fajar','dpib','XII',73,76,74,75,72),
+    -> (7,25007,'Gina','tp','XII',60,82,81,83,84),
+    -> (8,25008,'Nia','tflm','XII',69,72,70,71,73),
+    ->  (9,25009,'Indah','toi','XII',85,88,86,87,89),
+    -> (10,24001,'Citra','tkr','XIII',74,78,75,77,76),
+    ->  (11,24002,'Kiki','rpl','XIII',90,92,91,93,94),
+    -> (12,24003,'Lina','tkj','XIII',82,80,83,90,78),
+    -> (13,24004,'Mira','sija','XIII',76,79,78,77,80),
+    -> (14,24005,'Hadi','dkv','XIII',88,85,87,86,89),
+    ->  (15,24006,'Oki','tkp','XIII',68,50,67,66,69),
+    -> (16,24007,'Putri','dpib','XIII',79,81,80,82,83),
+    -> (17,24008,'Raka','tp','XIII',84,86,85,87,88),
+    ->  (18,24009,'Sinta','tflm','XIII',71,73,72,74,75),
+    -> (19,24010,'Toni','toi','XIII',77,79,78,80,81),
+    ->  (20,24011,'Zaky','tkr','XIII',69,70,68,71,72),
+    -> (21,24012,'Vina','rpl','XIII',91,93,92,94,95),
+    -> (22,25010,'Wawan','tkj','XII',75,77,76,78,79),
+    -> (23,25011,'Yani','sija','XII',83,85,50,86,87),
+    -> (24,25012,'Umar','dkv','XII',89,87,88,90,91),
+    ->  (25,24013,'Rizky','tp','XIII',80,82,81,83,84);
+Query OK, 25 rows affected (0.014 sec)
+Records: 25  Duplicates: 0  Warnings: 0
+
+MariaDB [db_tka2026]> select * from nilai_tka2026
+    -> ;
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+| id | nis   | nama  | jurusan | kelas | b_indo | matematika | b_inggris | pilihan_1 | pilihan_2 |
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+|  1 | 25001 | Andi  | rpl     | XII   |     78 |         85 |        80 |        82 |        79 |
+|  2 | 25002 | Budi  | tkj     | XII   |     70 |         75 |        72 |        74 |        71 |
+|  3 | 25003 | Joko  | sija    | XII   |     88 |         90 |        85 |        89 |        87 |
+|  4 | 25004 | Dewi  | dkv     | XII   |     92 |         78 |        88 |        90 |        91 |
+|  5 | 25005 | Eko   | tkp     | XII   |     65 |         70 |        68 |        67 |        69 |
+|  6 | 25006 | Fajar | dpib    | XII   |     73 |         76 |        74 |        75 |        72 |
+|  7 | 25007 | Gina  | tp      | XII   |     60 |         82 |        81 |        83 |        84 |
+|  8 | 25008 | Nia   | tflm    | XII   |     69 |         72 |        70 |        71 |        73 |
+|  9 | 25009 | Indah | toi     | XII   |     85 |         88 |        86 |        87 |        89 |
+| 10 | 24001 | Citra | tkr     | XIII  |     74 |         78 |        75 |        77 |        76 |
+| 11 | 24002 | Kiki  | rpl     | XIII  |     90 |         92 |        91 |        93 |        94 |
+| 12 | 24003 | Lina  | tkj     | XIII  |     82 |         80 |        83 |        90 |        78 |
+| 13 | 24004 | Mira  | sija    | XIII  |     76 |         79 |        78 |        77 |        80 |
+| 14 | 24005 | Hadi  | dkv     | XIII  |     88 |         85 |        87 |        86 |        89 |
+| 15 | 24006 | Oki   | tkp     | XIII  |     68 |         50 |        67 |        66 |        69 |
+| 16 | 24007 | Putri | dpib    | XIII  |     79 |         81 |        80 |        82 |        83 |
+| 17 | 24008 | Raka  | tp      | XIII  |     84 |         86 |        85 |        87 |        88 |
+| 18 | 24009 | Sinta | tflm    | XIII  |     71 |         73 |        72 |        74 |        75 |
+| 19 | 24010 | Toni  | toi     | XIII  |     77 |         79 |        78 |        80 |        81 |
+| 20 | 24011 | Zaky  | tkr     | XIII  |     69 |         70 |        68 |        71 |        72 |
+| 21 | 24012 | Vina  | rpl     | XIII  |     91 |         93 |        92 |        94 |        95 |
+| 22 | 25010 | Wawan | tkj     | XII   |     75 |         77 |        76 |        78 |        79 |
+| 23 | 25011 | Yani  | sija    | XII   |     83 |         85 |        50 |        86 |        87 |
+| 24 | 25012 | Umar  | dkv     | XII   |     89 |         87 |        88 |        90 |        91 |
+| 25 | 24013 | Rizky | tp      | XIII  |     80 |         82 |        81 |        83 |        84 |
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+25 rows in set (0.001 sec)
+
+MariaDB [db_tka2026]>  update nilai_TKA2026
+    -> set nama = 'Yuni'
+    -> where nama = 'Yani';
+Query OK, 1 row affected (0.008 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
+MariaDB [db_tka2026]> select * from nilai_tka2026
+    -> ;
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+| id | nis   | nama  | jurusan | kelas | b_indo | matematika | b_inggris | pilihan_1 | pilihan_2 |
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+|  1 | 25001 | Andi  | rpl     | XII   |     78 |         85 |        80 |        82 |        79 |
+|  2 | 25002 | Budi  | tkj     | XII   |     70 |         75 |        72 |        74 |        71 |
+|  3 | 25003 | Joko  | sija    | XII   |     88 |         90 |        85 |        89 |        87 |
+|  4 | 25004 | Dewi  | dkv     | XII   |     92 |         78 |        88 |        90 |        91 |
+|  5 | 25005 | Eko   | tkp     | XII   |     65 |         70 |        68 |        67 |        69 |
+|  6 | 25006 | Fajar | dpib    | XII   |     73 |         76 |        74 |        75 |        72 |
+|  7 | 25007 | Gina  | tp      | XII   |     60 |         82 |        81 |        83 |        84 |
+|  8 | 25008 | Nia   | tflm    | XII   |     69 |         72 |        70 |        71 |        73 |
+|  9 | 25009 | Indah | toi     | XII   |     85 |         88 |        86 |        87 |        89 |
+| 10 | 24001 | Citra | tkr     | XIII  |     74 |         78 |        75 |        77 |        76 |
+| 11 | 24002 | Kiki  | rpl     | XIII  |     90 |         92 |        91 |        93 |        94 |
+| 12 | 24003 | Lina  | tkj     | XIII  |     82 |         80 |        83 |        90 |        78 |
+| 13 | 24004 | Mira  | sija    | XIII  |     76 |         79 |        78 |        77 |        80 |
+| 14 | 24005 | Hadi  | dkv     | XIII  |     88 |         85 |        87 |        86 |        89 |
+| 15 | 24006 | Oki   | tkp     | XIII  |     68 |         50 |        67 |        66 |        69 |
+| 16 | 24007 | Putri | dpib    | XIII  |     79 |         81 |        80 |        82 |        83 |
+| 17 | 24008 | Raka  | tp      | XIII  |     84 |         86 |        85 |        87 |        88 |
+| 18 | 24009 | Sinta | tflm    | XIII  |     71 |         73 |        72 |        74 |        75 |
+| 19 | 24010 | Toni  | toi     | XIII  |     77 |         79 |        78 |        80 |        81 |
+| 20 | 24011 | Zaky  | tkr     | XIII  |     69 |         70 |        68 |        71 |        72 |
+| 21 | 24012 | Vina  | rpl     | XIII  |     91 |         93 |        92 |        94 |        95 |
+| 22 | 25010 | Wawan | tkj     | XII   |     75 |         77 |        76 |        78 |        79 |
+| 23 | 25011 | Yuni  | sija    | XII   |     83 |         85 |        50 |        86 |        87 |
+| 24 | 25012 | Umar  | dkv     | XII   |     89 |         87 |        88 |        90 |        91 |
+| 25 | 24013 | Rizky | tp      | XIII  |     80 |         82 |        81 |        83 |        84 |
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+25 rows in set (0.001 sec)
+
+MariaDB [db_tka2026]> select min(matematika) from nilai_TKA2026;
++-----------------+
+| min(matematika) |
++-----------------+
+|              50 |
++-----------------+
+1 row in set (0.003 sec)
+
+MariaDB [db_tka2026]> select nama, jurusan, kelas, b_inggris
+    -> from nilai_TKA2026
+    -> limit 1;
++------+---------+-------+-----------+
+| nama | jurusan | kelas | b_inggris |
++------+---------+-------+-----------+
+| Andi | rpl     | XII   |        80 |
++------+---------+-------+-----------+
+1 row in set (0.001 sec)
+
+MariaDB [db_tka2026]> select count(*) from nilai_TKA2026
+    -> ;
++----------+
+| count(*) |
++----------+
+|       25 |
++----------+
+1 row in set (0.001 sec)
+
+MariaDB [db_tka2026]> select distinct jurasan from nilai_TKA2026;
++---------+
+| jurusan |
++---------+
+| rpl     |
+| tkj     |
+| sija    |
+| dkv     |
+| tkp     |
+| dpib    |
+| tp      |
+| tflm    |
+| toi     |
+| tkr     |
++---------+
+10 rows in set (0.003 sec)
+
+MariaDB [db_tka2026]> select sum(pilihan_1) from nilai_TKA2026;
++----------------+
+| sum(pilihan_1) |
++----------------+
+|           2032 |
++----------------+
+1 row in set (0.001 sec)
+
+MariaDB [db_tka2026]> select avg(b_indo) as rata_indo,
+    -> AVG(matematika) AS rata_mtk,
+    -> AVG(b_inggris) AS rata_inggris,
+    -> AVG(pilihan_1) AS rata_pilihan1,
+    -> AVG(pilihan_2) AS rata_pilihan2
+    -> from nilai_TKA2026;
++-----------+----------+--------------+---------------+---------------+
+| rata_indo | rata_mtk | rata_inggris | rata_pilihan1 | rata_pilihan2 |
++-----------+----------+--------------+---------------+---------------+
+|   78.2400 |  79.7200 |      78.2000 |       81.2800 |       81.4400 |
++-----------+----------+--------------+---------------+---------------+
+1 row in set (0.084 sec)
+
+MariaDB [db_tka2026]> select * from nilai_TKA2026 where kelas = 'XII' and jurasan = 'rpl';
++----+-------+------+---------+-------+--------+------------+-----------+-----------+-----------+
+| id | nis   | nama | jurusan | kelas | b_indo | matematika | b_inggris | pilihan_1 | pilihan_2 |
++----+-------+------+---------+-------+--------+------------+-----------+-----------+-----------+
+|  1 | 25001 | Andi | rpl     | XII   |     78 |         85 |        80 |        82 |        79 |
++----+-------+------+---------+-------+--------+------------+-----------+-----------+-----------+
+1 row in set (0.088 sec)
+
+MariaDB [db_tka2026]> select * from nilai_TKA2026 where jurusan = 'tflm' or b_indo >= 80;
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+| id | nis   | nama  | jurusan | kelas | b_indo | matematika | b_inggris | pilihan_1 | pilihan_2 |
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+|  3 | 25003 | Joko  | sija    | XII   |     88 |         90 |        85 |        89 |        87 |
+|  4 | 25004 | Dewi  | dkv     | XII   |     92 |         78 |        88 |        90 |        91 |
+|  8 | 25008 | Nia   | tflm    | XII   |     69 |         72 |        70 |        71 |        73 |
+|  9 | 25009 | Indah | toi     | XII   |     85 |         88 |        86 |        87 |        89 |
+| 11 | 24002 | Kiki  | rpl     | XIII  |     90 |         92 |        91 |        93 |        94 |
+| 12 | 24003 | Lina  | tkj     | XIII  |     82 |         80 |        83 |        90 |        78 |
+| 14 | 24005 | Hadi  | dkv     | XIII  |     88 |         85 |        87 |        86 |        89 |
+| 17 | 24008 | Raka  | tp      | XIII  |     84 |         86 |        85 |        87 |        88 |
+| 18 | 24009 | Sinta | tflm    | XIII  |     71 |         73 |        72 |        74 |        75 |
+| 21 | 24012 | Vina  | rpl     | XIII  |     91 |         93 |        92 |        94 |        95 |
+| 23 | 25011 | Yuni  | sija    | XII   |     83 |         85 |        50 |        86 |        87 |
+| 24 | 25012 | Umar  | dkv     | XII   |     89 |         87 |        88 |        90 |        91 |
+| 25 | 24013 | Rizky | tp      | XIII  |     80 |         82 |        81 |        83 |        84 |
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+13 rows in set (0.082 sec)
+
+MariaDB [db_tka2026]> select nama, kelas, jurasan, b_indo from nilai_TKA2026 where jurasan = 'tflm' or b_indo >= 80;
++-------+-------+---------+--------+
+| nama  | kelas | jurusan | b_indo |
++-------+-------+---------+--------+
+| Joko  | XII   | sija    |     88 |
+| Dewi  | XII   | dkv     |     92 |
+| Nia   | XII   | tflm    |     69 |
+| Indah | XII   | toi     |     85 |
+| Kiki  | XIII  | rpl     |     90 |
+| Lina  | XIII  | tkj     |     82 |
+| Hadi  | XIII  | dkv     |     88 |
+| Raka  | XIII  | tp      |     84 |
+| Sinta | XIII  | tflm    |     71 |
+| Vina  | XIII  | rpl     |     91 |
+| Yuni  | XII   | sija    |     83 |
+| Umar  | XII   | dkv     |     89 |
+| Rizky | XIII  | tp      |     80 |
++-------+-------+---------+--------+
+13 rows in set (0.001 sec)
+
+MariaDB [db_tka2026]> select * from nilai_TKA2026 where kelas != 'XII';
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+| id | nis   | nama  | jurusan | kelas | b_indo | matematika | b_inggris | pilihan_1 | pilihan_2 |
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+| 10 | 24001 | Citra | tkr     | XIII  |     74 |         78 |        75 |        77 |        76 |
+| 11 | 24002 | Kiki  | rpl     | XIII  |     90 |         92 |        91 |        93 |        94 |
+| 12 | 24003 | Lina  | tkj     | XIII  |     82 |         80 |        83 |        90 |        78 |
+| 13 | 24004 | Mira  | sija    | XIII  |     76 |         79 |        78 |        77 |        80 |
+| 14 | 24005 | Hadi  | dkv     | XIII  |     88 |         85 |        87 |        86 |        89 |
+| 15 | 24006 | Oki   | tkp     | XIII  |     68 |         50 |        67 |        66 |        69 |
+| 16 | 24007 | Putri | dpib    | XIII  |     79 |         81 |        80 |        82 |        83 |
+| 17 | 24008 | Raka  | tp      | XIII  |     84 |         86 |        85 |        87 |        88 |
+| 18 | 24009 | Sinta | tflm    | XIII  |     71 |         73 |        72 |        74 |        75 |
+| 19 | 24010 | Toni  | toi     | XIII  |     77 |         79 |        78 |        80 |        81 |
+| 20 | 24011 | Zaky  | tkr     | XIII  |     69 |         70 |        68 |        71 |        72 |
+| 21 | 24012 | Vina  | rpl     | XIII  |     91 |         93 |        92 |        94 |        95 |
+| 25 | 24013 | Rizky | tp      | XIII  |     80 |         82 |        81 |        83 |        84 |
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+13 rows in set (0.082 sec)
+
+MariaDB [db_tka2026]> select * from nilai_TKA2026 where nama like '%1';
+Empty set (0.003 sec)
+
+MariaDB [db_tka2026]> select * from nilai_TKA2026 where nama like '%i';
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+| id | nis   | nama  | jurusan | kelas | b_indo | matematika | b_inggris | pilihan_1 | pilihan_2 |
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+|  1 | 25001 | Andi  | rpl     | XII   |     78 |         85 |        80 |        82 |        79 |
+|  2 | 25002 | Budi  | tkj     | XII   |     70 |         75 |        72 |        74 |        71 |
+|  4 | 25004 | Dewi  | dkv     | XII   |     92 |         78 |        88 |        90 |        91 |
+| 11 | 24002 | Kiki  | rpl     | XIII  |     90 |         92 |        91 |        93 |        94 |
+| 14 | 24005 | Hadi  | dkv     | XIII  |     88 |         85 |        87 |        86 |        89 |
+| 15 | 24006 | Oki   | tkp     | XIII  |     68 |         50 |        67 |        66 |        69 |
+| 16 | 24007 | Putri | dpib    | XIII  |     79 |         81 |        80 |        82 |        83 |
+| 19 | 24010 | Toni  | toi     | XIII  |     77 |         79 |        78 |        80 |        81 |
+| 23 | 25011 | Yuni  | sija    | XII   |     83 |         85 |        50 |        86 |        87 |
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+9 rows in set (0.001 sec)
+
+MariaDB [db_tka2026]> select * from nilai_TKA2026 limit 5;
++----+-------+------+---------+-------+--------+------------+-----------+-----------+-----------+
+| id | nis   | nama | jurusan | kelas | b_indo | matematika | b_inggris | pilihan_1 | pilihan_2 |
++----+-------+------+---------+-------+--------+------------+-----------+-----------+-----------+
+|  1 | 25001 | Andi | rpl     | XII   |     78 |         85 |        80 |        82 |        79 |
+|  2 | 25002 | Budi | tkj     | XII   |     70 |         75 |        72 |        74 |        71 |
+|  3 | 25003 | Joko | sija    | XII   |     88 |         90 |        85 |        89 |        87 |
+|  4 | 25004 | Dewi | dkv     | XII   |     92 |         78 |        88 |        90 |        91 |
+|  5 | 25005 | Eko  | tkp     | XII   |     65 |         70 |        68 |        67 |        69 |
++----+-------+------+---------+-------+--------+------------+-----------+-----------+-----------+
+5 rows in set (0.000 sec)
+
+MariaDB [db_tka2026]> select * from nilai_TKA2026 order by matematika desc limit 5;
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+| id | nis   | nama  | jurusan | kelas | b_indo | matematika | b_inggris | pilihan_1 | pilihan_2 |
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+| 21 | 24012 | Vina  | rpl     | XIII  |     91 |         93 |        92 |        94 |        95 |
+| 11 | 24002 | Kiki  | rpl     | XIII  |     90 |         92 |        91 |        93 |        94 |
+|  3 | 25003 | Joko  | sija    | XII   |     88 |         90 |        85 |        89 |        87 |
+|  9 | 25009 | Indah | toi     | XII   |     85 |         88 |        86 |        87 |        89 |
+| 24 | 25012 | Umar  | dkv     | XII   |     89 |         87 |        88 |        90 |        91 |
++----+-------+-------+---------+-------+--------+------------+-----------+-----------+-----------+
+5 rows in set (0.083 sec)
+
+MariaDB [db_tka2026]> select nama, matematika from nilai_TKA2026 order by matematika desc limit 5;
++-------+------------+
+| nama  | matematika |
++-------+------------+
+| Vina  |         93 |
+| Kiki  |         92 |
+| Joko  |         90 |
+| Indah |         88 |
+| Umar  |         87 |
++-------+------------+
+5 rows in set (0.001 sec)
+
+MariaDB [db_tka2026]> select nama,
+    -> b_indo as bahasa_indonesia, matematika, b_inggris as bahasa_inggris, pilihan_1, pilihan_2,
+    -> (b_indo + matematika + b_inggris + pilihan_1 + pilihan_2) / 5 as rata_rata from nilai_TKA2026;
++-------+------------------+------------+----------------+-----------+-----------+-----------+
+| nama  | bahasa_indonesia | matematika | bahasa_inggris | pilihan_1 | pilihan_2 | rata_rata |
++-------+------------------+------------+----------------+-----------+-----------+-----------+
+| Andi  |               78 |         85 |             80 |        82 |        79 |   80.8000 |
+| Budi  |               70 |         75 |             72 |        74 |        71 |   72.4000 |
+| Joko  |               88 |         90 |             85 |        89 |        87 |   87.8000 |
+| Dewi  |               92 |         78 |             88 |        90 |        91 |   87.8000 |
+| Eko   |               65 |         70 |             68 |        67 |        69 |   67.8000 |
+| Fajar |               73 |         76 |             74 |        75 |        72 |   74.0000 |
+| Gina  |               60 |         82 |             81 |        83 |        84 |   78.0000 |
+| Nia   |               69 |         72 |             70 |        71 |        73 |   71.0000 |
+| Indah |               85 |         88 |             86 |        87 |        89 |   87.0000 |
+| Citra |               74 |         78 |             75 |        77 |        76 |   76.0000 |
+| Kiki  |               90 |         92 |             91 |        93 |        94 |   92.0000 |
+| Lina  |               82 |         80 |             83 |        90 |        78 |   82.6000 |
+| Mira  |               76 |         79 |             78 |        77 |        80 |   78.0000 |
+| Hadi  |               88 |         85 |             87 |        86 |        89 |   87.0000 |
+| Oki   |               68 |         50 |             67 |        66 |        69 |   64.0000 |
+| Putri |               79 |         81 |             80 |        82 |        83 |   81.0000 |
+| Raka  |               84 |         86 |             85 |        87 |        88 |   86.0000 |
+| Sinta |               71 |         73 |             72 |        74 |        75 |   73.0000 |
+| Toni  |               77 |         79 |             78 |        80 |        81 |   79.0000 |
+| Zaky  |               69 |         70 |             68 |        71 |        72 |   70.0000 |
+| Vina  |               91 |         93 |             92 |        94 |        95 |   93.0000 |
+| Wawan |               75 |         77 |             76 |        78 |        79 |   77.0000 |
+| Yuni  |               83 |         85 |             50 |        86 |        87 |   78.2000 |
+| Umar  |               89 |         87 |             88 |        90 |        91 |   89.0000 |
+| Rizky |               80 |         82 |             81 |        83 |        84 |   82.0000 |
++-------+------------------+------------+----------------+-----------+-----------+-----------+
+25 rows in set (0.087 sec)
+
+MariaDB [db_tka2026]> select count(*) from nilai_TKA2026 where kelas = 'XII';
++----------+
+| count(*) |
++----------+
+|       12 |
++----------+
+1 row in set (0.001 sec)
+
+MariaDB [db_tka2026]> select count(*) from nilai_TKA2026 where kelas = 'XIII';
++----------+
+| count(*) |
++----------+
+|       13 |
++----------+
+1 row in set (0.001 sec)
+
+MariaDB [db_tka2026]> select nama, jurasan, kelas,
+    -> (b_indo + matematika + b_inggris + pilihan_1 + pilihan_2) / 5 as total_nilai from nilai_TKA2026;
++-------+---------+-------+-------------+
+| nama  | jurusan | kelas | total_nilai |
++-------+---------+-------+-------------+
+| Andi  | rpl     | XII   |     80.8000 |
+| Budi  | tkj     | XII   |     72.4000 |
+| Joko  | sija    | XII   |     87.8000 |
+| Dewi  | dkv     | XII   |     87.8000 |
+| Eko   | tkp     | XII   |     67.8000 |
+| Fajar | dpib    | XII   |     74.0000 |
+| Gina  | tp      | XII   |     78.0000 |
+| Nia   | tflm    | XII   |     71.0000 |
+| Indah | toi     | XII   |     87.0000 |
+| Citra | tkr     | XIII  |     76.0000 |
+| Kiki  | rpl     | XIII  |     92.0000 |
+| Lina  | tkj     | XIII  |     82.6000 |
+| Mira  | sija    | XIII  |     78.0000 |
+| Hadi  | dkv     | XIII  |     87.0000 |
+| Oki   | tkp     | XIII  |     64.0000 |
+| Putri | dpib    | XIII  |     81.0000 |
+| Raka  | tp      | XIII  |     86.0000 |
+| Sinta | tflm    | XIII  |     73.0000 |
+| Toni  | toi     | XIII  |     79.0000 |
+| Zaky  | tkr     | XIII  |     70.0000 |
+| Vina  | rpl     | XIII  |     93.0000 |
+| Wawan | tkj     | XII   |     77.0000 |
+| Yuni  | sija    | XII   |     78.2000 |
+| Umar  | dkv     | XII   |     89.0000 |
+| Rizky | tp      | XIII  |     82.0000 |
++-------+---------+-------+-------------+
+25 rows in set (0.001 sec)
+
+MariaDB [db_tka2026]>
